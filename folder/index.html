@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Commerce Sales Analytics Dashboard | Project Blog</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f9fb;
+      color: #333;
+      line-height: 1.7;
+    }
+
+    header {
+      background: linear-gradient(135deg, #4f46e5, #3b82f6);
+      color: white;
+      text-align: center;
+      padding: 70px 20px;
+    }
+
+    header h1 {
+      font-size: 2.7rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.15rem;
+      opacity: 0.9;
+    }
+
+    section {
+      max-width: 950px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      color: #1e3a8a;
+      border-left: 5px solid #3b82f6;
+      padding-left: 10px;
+      margin-top: 40px;
+    }
+
+    h3 {
+      color: #2563eb;
+      margin-top: 25px;
+    }
+
+    ul {
+      margin-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .highlight {
+      background: #eef2ff;
+      border-left: 4px solid #6366f1;
+      padding: 12px 15px;
+      margin: 25px 0;
+      border-radius: 6px;
+    }
+
+    .screenshot-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 25px;
+    }
+
+    .screenshot {
+      background: #fff;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      border-radius: 10px;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .screenshot:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+    }
+
+    .screenshot img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .screenshot p {
+      text-align: center;
+      padding: 10px;
+      background: #f8fafc;
+      font-weight: 500;
+      color: #1e40af;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background-color: #111827;
+      color: #f3f4f6;
+      margin-top: 50px;
+    }
+
+    a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>E-Commerce Sales Analytics Dashboard</h1>
+    <p>Transforming raw data into actionable business insights using Streamlit, Plotly, Pandas & MySQL</p>
+  </header>
+
+  <section>
+    <h2>💡 Project Overview</h2>
+    <p>
+      The <strong>E-Commerce Sales Analytics Dashboard</strong> is an interactive, data-driven web app designed to help businesses
+      monitor sales performance and visualize key insights in real-time. Built with <strong>Streamlit, Plotly, Pandas, and MySQL</strong>,
+      it enables data-driven decision-making at zero licensing cost.
+    </p>
+
+    <div class="highlight">
+      <strong>Objective:</strong> Provide a centralized, cost-effective platform for e-commerce analytics using open-source technologies.
+    </div>
+
+    <h2>⚙️ Tech Stack</h2>
+    <ul>
+      <li><strong>Frontend:</strong> Streamlit + Plotly (for UI & data visualization)</li>
+      <li><strong>Backend:</strong> Python (Pandas for data handling)</li>
+      <li><strong>Database:</strong> MySQL (for sales data storage)</li>
+    </ul>
+
+    <h2>🧠 System Design</h2>
+    <ul>
+      <li><strong>Presentation Layer:</strong> Streamlit for user interaction and filters.</li>
+      <li><strong>Logic Layer:</strong> Python + Pandas for KPI calculations and data cleaning.</li>
+      <li><strong>Database Layer:</strong> MySQL for persistent data management.</li>
+    </ul>
+
+    <h2>📊 Implementation Snapshots</h2>
+    <p>Below are some key screenshots from the project showcasing major features of the dashboard:</p>
+
+    <div class="screenshot-gallery">
+      <div class="screenshot">
+        <img src="hero.png" alt="Streamlit Home Page Screenshot">
+        <p><i class="fa-solid fa-house"></i> Streamlit Home Page</p>
+      </div>
+
+      <div class="screenshot">
+        <img src="k.png" alt="KPI Dashboard">
+        <p><i class="fa-solid fa-chart-column"></i> Dashboard with KPIs</p>
+      </div>
+
+      <div class="screenshot">
+        <img src="ba.png" alt="Sales by Category">
+        <p><i class="fa-solid fa-layer-group"></i> Sales by Category (Bar Chart)</p>
+      </div>
+
+      <div class="screenshot">
+        <img src="pie.png" alt="Regional Sales Distribution">
+        <p><i class="fa-solid fa-globe"></i> Regional Sales Distribution (Pie Chart)</p>
+      </div>
+
+      <div class="screenshot">
+        <img src="ad.png" alt="Add Order Form">
+        <p><i class="fa-solid fa-cart-plus"></i> Add Order Interface</p>
+      </div>
+    </div>
+
+    <h2>📈 Key Features & Insights</h2>
+    <ul>
+      <li>Interactive filters for time, category, and region.</li>
+      <li>KPIs like Total Sales, Total Orders, and Profit Margin.</li>
+      <li>Real-time order insertion and dynamic updates.</li>
+      <li>Top-performing products and regions easily identifiable.</li>
+    </ul>
+
+    <h2>🚀 Advantages</h2>
+    <ul>
+      <li>Open-source and free of licensing cost.</li>
+      <li>Real-time analytics from MySQL data.</li>
+      <li>Deployable on any local or cloud environment.</li>
+      <li>Intuitive and visually engaging dashboard.</li>
+    </ul>
+
+    <h2>⚙️ Future Enhancements</h2>
+    <ul>
+      <li>Machine learning models for sales forecasting.</li>
+      <li>User authentication with role-based access.</li>
+      <li>Integration of interactive geographical maps.</li>
+      <li>Cloud deployment via Streamlit Cloud or AWS EC2.</li>
+    </ul>
+
+    <h2>🏁 Conclusion</h2>
+    <p>
+      The <strong>E-Commerce Sales Analytics Dashboard</strong> bridges the gap between raw transactional data and strategic decision-making.
+      It demonstrates how open-source tools can deliver enterprise-level analytics—scalable, cost-efficient, and accessible for all.
+    </p>
+
+    <div class="highlight">
+      <p>🔗 <strong>Project Repository:</strong> 
+        <a href="https://github.com/dubeysam174/Ecommerce-Sales-analyzer-dashboard/tree/main/ba_miniproject" target="_blank">
+          View on GitHub
+        </a>
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Samarth Dubey | MCA Project - Chandigarh University</p>
+  </footer>
+
+</body>
+</html>
